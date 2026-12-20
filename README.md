@@ -6,15 +6,19 @@ ZynChat brings direct messages, group conversations, voice and video calls, post
 
 ## Installation
 
-**ZynChat 2.7.73** updates email recovery and settings search on Android, Windows and Linux. It also improves Google sign-in on Android. Choose **Continue with Email → Forgot password?**, enter your registered email and request a link. Copy the link without opening it, paste it into Account recovery, then choose a new password. Never share a sign-in or reset link.
+**ZynChat 2.7.74** improves email verification, account cleanup and local Panic Wipe on Android, Windows and Linux.
 
-For Firebase accounts, use ZynChat 2.7.73 on your primary device to deactivate or delete your account. Sign in again if prompted. In **Settings → Account Management**, request an email, paste its link into the confirmation dialog within ten minutes and type the requested action. Older clients cannot complete these two actions.
+- **Forgot password?** Enter your registered email and request a reset link. Copy the link without opening it, paste it in Account recovery and choose a new password.
+- **Delete or deactivate**. Sign in directly with your verified email or Google account. In Settings → Account Management request an email. Firebase calls this a “Sign in” link. Copy the newest link without opening it. Paste it in the same session within ten minutes and type the requested confirmation. Never share a verification link.
+- **Deactivate** ends sessions and hides the account from the user directory, feed and stories. Sign in again to reactivate.
+- **Delete** permanently removes the account, sent messages and stored account keys. Reserved usernames, safety records, backups and copies saved by other people may remain.
+- **Panic Wipe** clears local data for all accounts on this device and tries to revoke the current session. It does not delete your server account. If cleanup is incomplete, clear local app data and revoke the device from another session.
 
 | Platform | Download | Integrity |
 | --- | --- | --- |
-| Android | [Signed APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.73/ZynChat.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.73/ZynChat.apk.sha256) |
-| Windows x64 | [Standalone installer](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.73/ZynChat_Setup.exe) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.73/ZynChat_Setup.exe.sha256) |
-| Linux x64 | [AppImage](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.73/ZynChat.AppImage) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.73/ZynChat.AppImage.sha256) · [Signature](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.73/ZynChat.AppImage.asc) |
+| Android | [Signed APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.74/ZynChat.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.74/ZynChat.apk.sha256) |
+| Windows x64 | [Standalone installer](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.74/ZynChat_Setup.exe) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.74/ZynChat_Setup.exe.sha256) |
+| Linux x64 | [AppImage](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.74/ZynChat.AppImage) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.74/ZynChat.AppImage.sha256) · [Signature](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.74/ZynChat.AppImage.asc) |
 
 Choose the file for your platform under **Assets**. GitHub's automatic source archives contain repository files only. For an update, keep your existing app data and account. If installation fails, preserve the old installation while you check the version and signing identity.
 
@@ -55,4 +59,4 @@ Choose **Link as Companion** on the new device. On your signed-in device, open *
 - **Security** contains device linking, encryption and app locks.
 - Profile and feed loading can overlap, and desktop transitions are shorter.
 
-See [2.7.73 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.7.73). For abuse reports, use the in-app reporting controls. Keep chat excerpts, login codes and linking QR codes out of public issues.
+See [2.7.74 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.7.74). For abuse reports, use the in-app reporting controls. Keep chat excerpts, login codes and linking QR codes out of public issues.
