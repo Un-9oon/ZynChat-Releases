@@ -6,6 +6,8 @@ ZynChat brings direct messages, group conversations, voice and video calls, post
 
 ## Installation
 
+**Android 2.7.78** improves message and request alerts and distinguishes missed voice and video calls. Install the APK over your current app, open ZynChat and allow notifications. Windows and Linux remain on 2.7.77.
+
 **ZynChat 2.7.77** adds automatic encrypted backups and recovery after reinstalling on Android, Windows and Linux.
 
 - **Before uninstalling** open Settings → Storage & Backup → E2E Cloud Backup. Enable backups, save the recovery key outside the app and verify the last upload. Use Back up now before changing phones. While chats are open, ZynChat checks for changes every five minutes.
@@ -20,7 +22,7 @@ ZynChat brings direct messages, group conversations, voice and video calls, post
 
 | Platform | Download | Integrity |
 | --- | --- | --- |
-| Android | [Signed APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.77/ZynChat.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.77/ZynChat.apk.sha256) |
+| Android | [Signed APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.78/ZynChat.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.78/ZynChat.apk.sha256) |
 | Windows x64 | [Standalone installer](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.77/ZynChat_Setup.exe) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.77/ZynChat_Setup.exe.sha256) |
 | Linux x64 | [AppImage](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.77/ZynChat.AppImage) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.77/ZynChat.AppImage.sha256) · [Signature](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.77/ZynChat.AppImage.asc) |
 
@@ -63,4 +65,4 @@ Choose **Link as Companion** on the new device. On your signed-in device, open *
 - **Security** contains device linking, encryption and app locks.
 - Profile and feed loading can overlap, and desktop transitions are shorter.
 
-See [2.7.77 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.7.77). For abuse reports, use the in-app reporting controls. Keep chat excerpts, login codes and linking QR codes out of public issues.
+See [Android 2.7.78 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.7.78) and [2.7.77 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.7.77). For abuse reports, use the in-app reporting controls. Keep chat excerpts, login codes and linking QR codes out of public issues.
