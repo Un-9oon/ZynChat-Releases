@@ -6,9 +6,9 @@ ZynChat brings direct messages, group conversations, voice and video calls, post
 
 ## Installation
 
-**Android 2.7.78** improves message and request alerts and distinguishes missed voice and video calls. Install the APK over your current app, open ZynChat and allow notifications. Windows and Linux remain on 2.7.77.
+**ZynChat 2.8.0 · build 10114** is available for Android, Windows x64 and Linux x64. Update in place. On Android, open the app once and allow notifications.
 
-**ZynChat 2.7.77** adds automatic encrypted backups and recovery after reinstalling on Android, Windows and Linux.
+A previously verified device can keep messages pending while it reconnects. The app still checks the device before sending encrypted messages. If your session expires, sign back in on the same installation. Keep your recovery key and app data. A lost key or revoked device may require an encrypted backup or approval from another trusted device.
 
 - **Before uninstalling** open Settings → Storage & Backup → E2E Cloud Backup. Enable backups, save the recovery key outside the app and verify the last upload. Use Back up now before changing phones. While chats are open, ZynChat checks for changes every five minutes.
 - **After reinstalling** sign in to the same account and enter your saved recovery key before resetting the primary device. Alternatively, use another trusted device to approve the QR and transfer available history. Google sign-in alone cannot recover encrypted messages.
@@ -22,9 +22,9 @@ ZynChat brings direct messages, group conversations, voice and video calls, post
 
 | Platform | Download | Integrity |
 | --- | --- | --- |
-| Android | [Signed APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.78/ZynChat.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.78/ZynChat.apk.sha256) |
-| Windows x64 | [Standalone installer](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.77/ZynChat_Setup.exe) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.77/ZynChat_Setup.exe.sha256) |
-| Linux x64 | [AppImage](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.77/ZynChat.AppImage) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.77/ZynChat.AppImage.sha256) · [Signature](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.7.77/ZynChat.AppImage.asc) |
+| Android | [Signed APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat.apk.sha256) |
+| Windows x64 | [Standalone installer](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat_Setup.exe) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat_Setup.exe.sha256) |
+| Linux x64 | [AppImage](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat.AppImage) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat.AppImage.sha256) · [Signature](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat.AppImage.asc) |
 
 Choose the file for your platform under **Assets**. GitHub's automatic source archives contain repository files only. For an update, keep your existing app data and account. If installation fails, preserve the old installation while you check the version and signing identity.
 
@@ -61,8 +61,8 @@ Choose **Link as Companion** on the new device. On your signed-in device, open *
 
 ## What's changed
 
-- **Privacy** now groups contact limits, blocked users, reports and appeals. Friends-only mode limits interactions to accepted contacts.
-- **Security** contains device linking, encryption and app locks.
-- Profile and feed loading can overlap, and desktop transitions are shorter.
+- Keep each account's device identity separate and protect saved keys during sign-in.
+- Retry interrupted message delivery and ignore stale responses after switching accounts.
+- Resume call timeouts after server restarts and dismiss late alerts for calls that already ended.
 
-See [Android 2.7.78 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.7.78) and [2.7.77 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.7.77). For abuse reports, use the in-app reporting controls. Keep chat excerpts, login codes and linking QR codes out of public issues.
+See the [2.8.0 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.8.0). For abuse reports, use the in-app reporting controls. Keep chat excerpts, login codes and linking QR codes out of public issues.
