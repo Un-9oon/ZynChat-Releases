@@ -1,12 +1,12 @@
 # ZynChat for Android, Windows and Linux
 
-[Latest downloads](https://github.com/Un-9oon/ZynChat-Releases/releases/latest) · [All releases](https://github.com/Un-9oon/ZynChat-Releases/releases)
+[Downloads by platform](#installation) · [All releases](https://github.com/Un-9oon/ZynChat-Releases/releases)
 
 ZynChat brings direct messages, group conversations, voice and video calls, posts and stories to your phone and desktop. This repository distributes installation files and verification information.
 
 ## Installation
 
-**ZynChat 2.8.0 · build 10114** is available for Android, Windows x64 and Linux x64. Update in place. On Android, open the app once and allow notifications.
+**Windows x64** is on 2.8.3 (build 10117). **Android and Linux x64** are on 2.8.2 (build 10116). Update in place. On Android, open the app once and allow notifications.
 
 A previously verified device can keep messages pending while it reconnects. The app still checks the device before sending encrypted messages. If your session expires, sign back in on the same installation. Keep your recovery key and app data. A lost key or revoked device may require an encrypted backup or approval from another trusted device.
 
@@ -22,9 +22,9 @@ A previously verified device can keep messages pending while it reconnects. The 
 
 | Platform | Download | Integrity |
 | --- | --- | --- |
-| Android | [Signed APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat.apk.sha256) |
-| Windows x64 | [Standalone installer](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat_Setup.exe) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat_Setup.exe.sha256) |
-| Linux x64 | [AppImage](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat.AppImage) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat.AppImage.sha256) · [Signature](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.0/ZynChat.AppImage.asc) |
+| Android | [Signed APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.2/ZynChat.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.2/ZynChat.apk.sha256) |
+| Windows x64 | [Standalone installer](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.3/ZynChat_Setup.exe) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.3/ZynChat_Setup.exe.sha256) |
+| Linux x64 | [AppImage](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.2/ZynChat.AppImage) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.2/ZynChat.AppImage.sha256) · [Signature](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.2/ZynChat.AppImage.asc) |
 
 Choose the file for your platform under **Assets**. GitHub's automatic source archives contain repository files only. For an update, keep your existing app data and account. If installation fails, preserve the old installation while you check the version and signing identity.
 
@@ -33,6 +33,8 @@ Choose the file for your platform under **Assets**. GitHub's automatic source ar
 Open the verified APK on your device and choose **Update** if ZynChat is already installed. If Android reports a signature conflict, stop. Uninstalling may remove history and local keys.
 
 ### Windows
+
+Keep ZynChat running and connected for native alerts, including when minimized. Windows notification settings and Do not disturb can affect what you see. Turn on notification privacy in ZynChat to hide previews and sender names. Select a missed call to open call history. Closing the app ends live alerts.
 
 The standalone installer for this release is **unsigned**. The Microsoft Store package is a separate distribution. In PowerShell, from the download folder, compare the first command's hash with the downloaded checksum. A checksum can detect corruption but cannot authenticate the publisher. Stop on a mismatch or if you cannot establish trust in the download.
 
@@ -61,8 +63,11 @@ Choose **Link as Companion** on the new device. On your signed-in device, open *
 
 ## What's changed
 
+- Windows shows notifications for messages, reactions, requests and incoming or missed voice and video calls. Muted chats stay quiet.
+- Call history loads again. Responding to a call dismisses the alert on linked devices.
+
 - Keep each account's device identity separate and protect saved keys during sign-in.
 - Retry interrupted message delivery and ignore stale responses after switching accounts.
 - Resume call timeouts after server restarts and dismiss late alerts for calls that already ended.
 
-See the [2.8.0 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.8.0). For abuse reports, use the in-app reporting controls. Keep chat excerpts, login codes and linking QR codes out of public issues.
+See the [Windows 2.8.3 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.8.3) and [Android and Linux 2.8.2 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.8.2). For abuse reports, use the in-app reporting controls. Keep chat excerpts, login codes and linking QR codes out of public issues.
