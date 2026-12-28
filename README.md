@@ -6,7 +6,7 @@ ZynChat brings direct messages, group conversations, voice and video calls, post
 
 ## Installation
 
-**Android 3.8.2** ships as two signed APKs. Most recent phones use ARM64. Choose ARMv7 for a 32-bit ARM device. Update in place, open ZynChat once with your account signed in, and allow notifications.
+**Android 3.8.3** ships as two signed APKs. Most recent phones use ARM64. Choose ARMv7 for a 32-bit ARM device. Update in place, open ZynChat once with your account signed in, and allow notifications.
 
 A previously verified device can keep messages pending while it reconnects. The app still checks the device before sending encrypted messages. If your session expires, sign back in on the same installation. Keep your recovery key and app data. A lost key or revoked device may require an encrypted backup or approval from another trusted device.
 
@@ -22,10 +22,10 @@ A previously verified device can keep messages pending while it reconnects. The 
 
 | Platform | Download | Verification |
 | --- | --- | --- |
-| Android ARM64 | [APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat-arm64-v8a.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat-arm64-v8a.apk.sha256) |
-| Android ARMv7 | [APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat-armeabi-v7a.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat-armeabi-v7a.apk.sha256) |
+| Android ARM64 | [APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.3/ZynChat-arm64-v8a.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.3/ZynChat-arm64-v8a.apk.sha256) |
+| Android ARMv7 | [APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.3/ZynChat-armeabi-v7a.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.3/ZynChat-armeabi-v7a.apk.sha256) |
 | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9N88D1W8M3SM) | The Store manages Windows installations and updates. |
-| Linux x64 | [AppImage](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat.AppImage) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat.AppImage.sha256) · [Signature](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat.AppImage.asc) |
+| Linux x64 | [AppImage](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.3/ZynChat.AppImage) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.3/ZynChat.AppImage.sha256) · [Signature](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.3/ZynChat.AppImage.asc) |
 
 Choose the file for your platform under **Assets**. GitHub's automatic source archives contain repository files only. For an update, keep your existing app data and account. If installation fails, preserve the old installation while you check the version and signing identity.
 
@@ -56,7 +56,7 @@ Expected fingerprint for this release is `6B2071DF7E281852BAD65397B215259BD10591
 
 Choose **Link as Companion** on the new device. On your signed-in device, open **Settings → Security → Linked Devices** and approve only the QR code on your own desktop. Keep both devices online during transfer. Check an older conversation before retiring the original device. History restoration depends on what the source device still has.
 
-## What's changed in 3.8.2
+## What's changed in 3.8.3
 
 - See unread message and chat totals, open the notification inbox across layouts, and find heart reactions faster.
 - See reaction alerts and use Reply, React and Mark as read on eligible Android message previews. Hidden previews, locked chats and unavailable message text keep quick actions off.
