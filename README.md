@@ -6,7 +6,7 @@ ZynChat brings direct messages, group conversations, voice and video calls, post
 
 ## Installation
 
-**Android 3.8.1** ships as two signed APKs. Most recent phones use ARM64. Choose ARMv7 for a 32-bit ARM device. Update in place, open ZynChat once with your account signed in, and allow notifications.
+**Android 3.8.2** ships as two signed APKs. Most recent phones use ARM64. Choose ARMv7 for a 32-bit ARM device. Update in place, open ZynChat once with your account signed in, and allow notifications.
 
 A previously verified device can keep messages pending while it reconnects. The app still checks the device before sending encrypted messages. If your session expires, sign back in on the same installation. Keep your recovery key and app data. A lost key or revoked device may require an encrypted backup or approval from another trusted device.
 
@@ -20,31 +20,24 @@ A previously verified device can keep messages pending while it reconnects. The 
 - **Delete** permanently removes the account, sent messages and stored account keys. Reserved usernames, safety records, backups and copies saved by other people may remain.
 - **Panic Wipe** clears local data for all accounts on this device and tries to revoke the current session. It does not delete your server account. If cleanup is incomplete, clear local app data and revoke the device from another session.
 
-| Platform | Download | Integrity |
+| Platform | Download | Verification |
 | --- | --- | --- |
-| Android ARM64 | [Signed APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.1/ZynChat-arm64-v8a.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.1/ZynChat-arm64-v8a.apk.sha256) |
-| Android ARMv7 | [Signed APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.1/ZynChat-armeabi-v7a.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.1/ZynChat-armeabi-v7a.apk.sha256) |
-| Windows x64 | [Standalone installer](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.3/ZynChat_Setup.exe) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.3/ZynChat_Setup.exe.sha256) |
-| Linux x64 | [AppImage](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.2/ZynChat.AppImage) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.2/ZynChat.AppImage.sha256) · [Signature](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v2.8.2/ZynChat.AppImage.asc) |
+| Android ARM64 | [APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat-arm64-v8a.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat-arm64-v8a.apk.sha256) |
+| Android ARMv7 | [APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat-armeabi-v7a.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat-armeabi-v7a.apk.sha256) |
+| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9N88D1W8M3SM) | The Store manages Windows installations and updates. |
+| Linux x64 | [AppImage](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat.AppImage) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat.AppImage.sha256) · [Signature](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.2/ZynChat.AppImage.asc) |
 
 Choose the file for your platform under **Assets**. GitHub's automatic source archives contain repository files only. For an update, keep your existing app data and account. If installation fails, preserve the old installation while you check the version and signing identity.
 
 ### Android
 
-[Version 3.8.1](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v3.8.1) refreshes notification registration after device approval and reconnects. Incoming and missed voice and video alerts are kept separate. If alerts are missing, check Android notification permission and the individual message and call channels.
+Open **Privacy → Hide notification previews** to hide senders, messages and quick actions. With previews enabled, expand a supported message notification for Reply, React and Mark as read. App lock, protected chats or unavailable message text can keep those controls hidden. Open the app if an alert is generic. If alerts are missing, check Android notification permission and individual message and call channels.
 
 Open the verified APK on your device and choose **Update** if ZynChat is already installed. If Android reports a signature conflict, stop. Uninstalling may remove history and local keys.
 
 ### Windows
 
-Keep ZynChat running and connected for native alerts, including when minimized. Windows notification settings and Do not disturb can affect what you see. Turn on notification privacy in ZynChat to hide previews and sender names. Select a missed call to open call history. Closing the app ends live alerts.
-
-The standalone installer for this release is **unsigned**. The Microsoft Store package is a separate distribution. In PowerShell, from the download folder, compare the first command's hash with the downloaded checksum. A checksum can detect corruption but cannot authenticate the publisher. Stop on a mismatch or if you cannot establish trust in the download.
-
-```powershell
-Get-FileHash .\ZynChat_Setup.exe -Algorithm SHA256
-Get-Content .\ZynChat_Setup.exe.sha256
-```
+Install or update ZynChat from the [Microsoft Store](https://apps.microsoft.com/detail/9N88D1W8M3SM). The Windows release schedule is independent of the Android and Linux versions. Before switching from an older installer, secure an encrypted backup and keep your recovery key. Keep the existing installation until you verify your chats on the new one.
 
 ### Linux
 
@@ -53,8 +46,7 @@ Download the AppImage, checksum, detached signature and [public signing key](zyn
 ```sh
 gpg --show-keys --fingerprint zynchat-linux-signing.asc
 gpg --import zynchat-linux-signing.asc
-sha256sum ZynChat.AppImage
-cat ZynChat.AppImage.sha256
+sha256sum --check ZynChat.AppImage.sha256
 gpg --verify ZynChat.AppImage.asc ZynChat.AppImage
 ```
 
@@ -64,13 +56,12 @@ Expected fingerprint for this release is `6B2071DF7E281852BAD65397B215259BD10591
 
 Choose **Link as Companion** on the new device. On your signed-in device, open **Settings → Security → Linked Devices** and approve only the QR code on your own desktop. Keep both devices online during transfer. Check an older conversation before retiring the original device. History restoration depends on what the source device still has.
 
-## What's changed
+## What's changed in 3.8.2
 
-- Windows shows notifications for messages, reactions, requests and incoming or missed voice and video calls. Muted chats stay quiet.
-- Call history loads again. Responding to a call dismisses the alert on linked devices.
-
-- Keep each account's device identity separate and protect saved keys during sign-in.
-- Retry interrupted message delivery and ignore stale responses after switching accounts.
-- Resume call timeouts after server restarts and dismiss late alerts for calls that already ended.
+- See unread message and chat totals, open the notification inbox across layouts, and find heart reactions faster.
+- See reaction alerts and use Reply, React and Mark as read on eligible Android message previews. Hidden previews, locked chats and unavailable message text keep quick actions off.
+- Find notification previews, the app switcher cover and keyboard privacy under Privacy. Use Security for locks, linked devices and recovery.
+- Try four new call ringtones and four message tones. Call cards distinguish voice, video, missed and declined calls.
+- Open available cached messages read-only under “Someone” after a direct chat becomes unavailable. Missing keys or cleared local data can limit history.
 
 For earlier versions, see the [Windows 2.8.3 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.8.3) and [Android and Linux 2.8.2 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.8.2). For abuse reports, use the in-app reporting controls. Keep chat excerpts, login codes and linking QR codes out of public issues.
