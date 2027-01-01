@@ -6,7 +6,7 @@ ZynChat brings end-to-end encrypted direct messages, group conversations, voice 
 
 ## Installation
 
-**Android 3.8.5** ships as two signed APKs (same signing identity as earlier releases). Most modern phones use ARM64 (`versionCode 12136`). Choose ARMv7 (`versionCode 11136`) for 32-bit ARM devices. Update in place over your existing installation, open ZynChat once with your account signed in, and allow notifications.
+**Android 3.8.6** uses one signed APK for both ARM64 and ARMv7 (build 12137). Install over your current app and choose **Update** to keep your local data. Preserve your existing installation and keyring on Linux as well.
 
 A previously verified device can sign back in without needing another device to approve it. New devices must be approved from an existing trusted device using a 6-digit matching code (or QR companion linking). If your session expires, sign back in on the same installation. Keep your recovery key and app data. A lost key or revoked device requires an encrypted backup, another trusted device, or lost-phone recovery.
 
@@ -23,10 +23,9 @@ A previously verified device can sign back in without needing another device to 
 
 | Platform | Download | Verification |
 | --- | --- | --- |
-| Android ARM64 | [APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.5/ZynChat-arm64-v8a.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.5/ZynChat-arm64-v8a.apk.sha256) |
-| Android ARMv7 | [APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.5/ZynChat-armeabi-v7a.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.5/ZynChat-armeabi-v7a.apk.sha256) |
+| Android ARM64 and ARMv7 | [APK](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.6/ZynChat.apk) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.6/ZynChat.apk.sha256) |
 | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9N88D1W8M3SM) | The Store manages Windows installations and updates. |
-| Linux x64 | [AppImage](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.5/ZynChat.AppImage) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.5/ZynChat.AppImage.sha256) · [Signature](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.5/ZynChat.AppImage.asc) |
+| Linux x64 | [AppImage](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.6/ZynChat.AppImage) | [SHA-256](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.6/ZynChat.AppImage.sha256) · [Signature](https://github.com/Un-9oon/ZynChat-Releases/releases/download/v3.8.6/ZynChat.AppImage.asc) |
 
 Choose the file for your platform under **Assets**. GitHub's automatic source archives contain repository files only. For an update, keep your existing app data and account. If installation fails, preserve the old installation while you check the version and signing identity.
 
@@ -41,6 +40,8 @@ Open the verified APK on your device and choose **Update** if ZynChat is already
 Install or update ZynChat from the [Microsoft Store](https://apps.microsoft.com/detail/9N88D1W8M3SM). The Windows release schedule is independent of the Android and Linux versions. Before switching from an older installer, secure an encrypted backup and keep your recovery key. Keep the existing installation until you verify your chats on the new one.
 
 ### Linux
+
+If Urdu characters appear as empty squares, install an Urdu-capable font such as Noto Sans Arabic from your distribution and restart ZynChat. On Ubuntu, the `fonts-noto-core` package includes this font.
 
 Download the AppImage, checksum, detached signature and [public signing key](zynchat-linux-signing.asc) to one directory. Confirm the key fingerprint through a trusted independent channel before importing it.
 
@@ -59,12 +60,10 @@ On a new device signing in with your password or Google account, view the 6-digi
 
 To link a desktop via QR instead, choose **Link as Companion** on the new device and approve the QR code under **Settings → Security → Linked Devices**. Keep both devices online during history transfer and check older conversations before retiring the original device.
 
-## What's changed in 3.8.5
+## What's changed in 3.8.6
 
-- When you add a place to a post, you can type it or review a city estimate based on your IP address. The app explains the lookup before you choose it.
-- Sign-out now tells you if a step could not be confirmed, even when your connection drops.
-- Android uses system pickers for media without requesting broad access to your photo and video library on recent Android versions.
-- Settings, profile and messaging screens handle navigation during ongoing tasks more reliably.
-- The privacy notice now covers device approval, recovery, local drafts and starred messages.
+Install 3.8.6 (build 12137) once. With internet access the app checks for signed Shorebird patches on launch. A compatible update can download in the background and take effect on a subsequent full restart. Changes to native code, assets or permissions still require a new package.
 
-For earlier versions, see the [3.8.4 release](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v3.8.4), the [3.8.3 release](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v3.8.3), [Windows 2.8.3 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.8.3) and [Android and Linux 2.8.2 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.8.2). For abuse reports, use the in-app reporting controls. Keep chat excerpts, login codes and linking QR codes out of public issues.
+The first patch adds the installed build number to the update control and makes it available from the Linux sign-in screen. Look for **v3.8.6 (12137)** under **Check for Updates** after restarting. The installed package version stays at 3.8.6.
+
+For earlier versions, see the [3.8.5 release](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v3.8.5), the [3.8.4 release](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v3.8.4), the [3.8.3 release](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v3.8.3), [Windows 2.8.3 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.8.3) and [Android and Linux 2.8.2 release notes](https://github.com/Un-9oon/ZynChat-Releases/releases/tag/v2.8.2). For abuse reports, use the in-app reporting controls. Keep chat excerpts, login codes and linking QR codes out of public issues.
